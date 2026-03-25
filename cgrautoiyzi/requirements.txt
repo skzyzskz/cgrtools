@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+curl-cffi
+customtkinter
+Pillow
+colorama
+duckduckgo-search
+urllib3
